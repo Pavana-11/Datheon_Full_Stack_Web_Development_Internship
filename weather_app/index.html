@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="config.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="card">
+        <h1>⛅ Weather App</h1>
+
+        <form id="searchForm">
+            <input id="cityInput" type="text" placeholder="Enter a city" required>
+            <button type="submit">Search</button>
+            <button type="button" id="locationBtn" title="Use my location">📍</button>
+        </form>
+
+        <p id="message">Search for a city to begin.</p>
+
+        <section id="result" hidden>
+            <h2 id="city"></h2>
+            <p id="date"></p>
+            <img id="icon" alt="">
+            <p id="temp"></p>
+            <p id="description"></p>
+            <div class="stats">
+                <div>🌡️ Feels like<strong id="feels"></strong></div>
+                <div>💧 Humidity<strong id="humidity"></strong></div>
+                <div>💨 Wind<strong id="wind"></strong></div>
+            </div>
+            <h3>Coming days</h3>
+            <div id="forecast" class="forecast"></div>
+        </section>
+        <div class="info">
+    <h3>👕 What should I wear?</h3>
+    <p id="wear"></p>
+</div>
+
+<div class="info">
+    <h3>🍃 Air quality</h3>
+    <p id="air"></p>
+</div>
+
+<div class="info">
+    <h3>📈 Next 24 hours</h3>
+    <div id="chart" class="chart"></div>
+</div>
+    </main>
+</body>
+</html>

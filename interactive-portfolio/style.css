@@ -1,0 +1,308 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5ff;
+    color: #24304a;
+    line-height: 1.6;
+}
+header {
+    background-color: #24304a;
+    padding: 20px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #91a7ff;
+}
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+#home h1 {
+    font-size: 42px;
+    color: #24304a;
+    margin-bottom: 10px;
+}
+
+/* Career title */
+#home h2 {
+    font-size: 25px;
+    color: #4057c8;
+    margin-bottom: 15px;
+}
+
+/* Description */
+#home p {
+    max-width: 600px;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #4057c8;
+    color: white;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Button hover effect */
+.btn:hover {
+    background-color: #24304a;
+    transform: translateY(-3px);
+}
+/* About section */
+#about {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* About heading */
+#about h2 {
+    font-size: 32px;
+    color: #24304a;
+    margin-bottom: 20px;
+}
+
+/* About paragraph */
+#about p {
+    max-width: 750px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-size: 17px;
+}
+/* Skills section */
+
+/* Skills section */
+#skills {
+    padding: 60px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+/* Skills heading */
+#skills h2 {
+    width: 100%;
+    font-size: 32px;
+    color: #24304a;
+    margin-bottom: 20px;
+}
+
+/* Individual skill cards */
+.skill {
+    background-color: white;
+    width: 180px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+/* Skill names */
+.skill h3 {
+    color: #4057c8;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Skill percentage */
+.skill span {
+    color: #24304a;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Hover effect */
+.skill:hover {
+    transform: translateY(-7px);
+    background-color: #e8edff;
+}
+/* Projects section */
+#projects {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Projects heading */
+#projects h2 {
+    font-size: 32px;
+    color: #24304a;
+    margin-bottom: 30px;
+}
+
+/* Project filter container */
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Filter buttons */
+.project-filters button {
+    background-color: #4057c8;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+.project-filters button:hover {
+    background-color: #24304a;
+    transform: translateY(-3px);
+}
+/* Project cards */
+.project-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    min-height: 190px;
+    background-color: white;
+    padding: 25px;
+    margin: 12px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+/* Project title */
+.project-card h3 {
+    color: #4057c8;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* Project description */
+.project-card p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+/* View Project link */
+.project-card a {
+    display: inline-block;
+    background-color: #4057c8;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Link hover */
+.project-card a:hover {
+    background-color: #24304a;
+}
+
+/* Project card hover */
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+/* Contact section */
+#contacts {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #e8edff;
+}
+
+/* Contact heading */
+#contacts h2 {
+    font-size: 32px;
+    color: #24304a;
+    margin-bottom: 20px;
+}
+
+/* Contact description */
+#contacts p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* Contact links */
+#contacts a {
+    display: inline-block;
+    background-color: #4057c8;
+    color: white;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* Contact link hover */
+#contacts a:hover {
+    background-color: #24304a;
+    transform: translateY(-3px);
+}
+/* Dark mode */
+body.dark-mode {
+    background-color: #121827;
+    color: white;
+}
+
+body.dark-mode #home h1,
+body.dark-mode #about h2,
+body.dark-mode #skills h2,
+body.dark-mode #projects h2,
+body.dark-mode #contact h2 {
+    color: white;
+}
+
+body.dark-mode .skill,
+body.dark-mode .project-card,
+body.dark-mode #about p {
+    background-color: #24304a;
+    color: white;
+}
+
+body.dark-mode .skill span,
+body.dark-mode .project-card p {
+    color: #e0e0e0;
+}
+
+body.dark-mode #contact {
+    background-color: #1b263b;
+}
